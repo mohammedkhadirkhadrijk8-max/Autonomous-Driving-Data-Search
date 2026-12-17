@@ -1,5 +1,7 @@
 # 🚗 Autonomous Driving Data Search
 
+Start the [API](main.py) and check `GET /health` before loading the [search interface](app.py). The [population script](populate_db.py) prepares data for queries.
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20DB-DC2626.svg?logo=qdrant&logoColor=white)](https://qdrant.tech/)
